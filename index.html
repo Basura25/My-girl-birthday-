@@ -1,0 +1,288 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Happy Birthday My Love</title>
+<meta name="claude:search" content="A romantic birthday wishes website with a tap-to-open surprise, photo and video memories arranged in chapters, a birthday letter and a cake whose candles you blow out for confetti. Rose, sky blue and white theme with floating petals, script headings and soft clouds. Like a digital birthday card or love scrapbook.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Great+Vibes&family=Cormorant+Garamond:ital,wght@0,500;0,600;1,500&family=DM+Sans:wght@400;500;700&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#0f1a2b);--ink:light-dark(#2b2233,#f4eef6);--soft:light-dark(#6c5f73,#c9bfd0);--rose:light-dark(#e2557c,#ff7fa1);--rose2:light-dark(#ffd6e2,#5a2440);--sky:light-dark(#8fd3f4,#3d7fb0);--sky2:light-dark(#e6f6ff,#16263d);--card:light-dark(#fff,#18253a)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.6 "DM Sans",system-ui,sans-serif;overflow-x:clip}
+h1,h2{font-family:"Great Vibes",cursive;font-weight:400;line-height:1.05;margin:0;color:var(--rose)}
+h2{font-size:clamp(44px,8vw,72px)}
+.serif{font-family:"Cormorant Garamond",Georgia,serif}
+.wrap{max-width:1180px;margin:auto;padding:0 20px}
+img,video{display:block;max-width:100%}
+.rv{opacity:0;transform:translateY(30px);transition:opacity 1s ease,transform 1s ease}.rv.in{opacity:1;transform:none}
+button{font:inherit;cursor:pointer}
+button:focus-visible{outline:3px solid var(--sky);outline-offset:3px}
+#petals{position:fixed;inset:0;pointer-events:none;z-index:5;overflow:hidden}
+.pt{position:absolute;top:-40px;width:16px;height:13px;background:radial-gradient(circle at 30% 30%,#ffc2d4,#f07196);border-radius:150% 0 150% 0;opacity:.85;animation:fall linear forwards}
+@keyframes fall{to{transform:translate(var(--dx),110vh) rotate(720deg)}}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}.rv{opacity:1;transform:none}}
+</style>
+</head>
+<body>
+
+<style>
+#gate{position:fixed;inset:0;z-index:50;display:grid;place-items:center;text-align:center;padding:24px;background:linear-gradient(170deg,var(--sky2) 0%,var(--bg) 50%,var(--rose2) 100%);transition:opacity 1.2s,visibility 1.2s}
+#gate.gone{opacity:0;visibility:hidden}
+.gift{width:150px;height:150px;margin:0 auto 26px;position:relative;animation:bob 2.4s ease-in-out infinite}
+.gift .box{position:absolute;bottom:0;left:15px;width:120px;height:92px;background:var(--rose);border-radius:10px}
+.gift .lid{position:absolute;bottom:88px;left:5px;width:140px;height:30px;background:#f07196;border-radius:8px;transition:transform .8s}
+.gift .rib{position:absolute;bottom:0;left:66px;width:18px;height:118px;background:var(--sky)}
+.gift .bow{position:absolute;bottom:112px;left:50px;width:50px;height:34px}
+.gift .bow::before,.gift .bow::after{content:"";position:absolute;width:26px;height:26px;border:7px solid var(--sky);border-radius:50% 50% 0 50%;top:0}
+.gift .bow::before{left:-2px;transform:rotate(-20deg)}.gift .bow::after{right:-2px;transform:scaleX(-1) rotate(-20deg)}
+#gate.open .lid,#gate.open .bow,#gate.open .rib{transform:translateY(-60px) rotate(-14deg)}
+@keyframes bob{50%{transform:translateY(-10px)}}
+#gate p{color:var(--soft);margin:10px 0 26px}
+.btn{border:0;background:var(--rose);color:#fff;padding:14px 32px;border-radius:99px;font-weight:700;box-shadow:0 10px 30px -10px var(--rose);min-height:48px}
+.btn.alt{background:var(--sky);color:#123}
+</style>
+<div id="gate">
+  <div>
+    <div class="gift"><div class="box"></div><div class="rib"></div><div class="lid"></div><div class="bow"></div></div>
+    <h1 style="font-size:clamp(46px,9vw,76px)">A little surprise</h1>
+    <p class="serif" style="font-size:22px;font-style:italic">made only for you, my love</p>
+    <button class="btn" id="openBtn">Open your gift</button>
+  </div>
+</div>
+
+<style>
+#hero{min-height:100svh;position:relative;overflow:hidden;background:linear-gradient(180deg,var(--sky) 0%,var(--sky2) 55%,var(--bg) 100%);display:grid;align-items:center;padding:60px 0 80px}
+.cloud{position:absolute;background:#fff;border-radius:99px;opacity:.85;filter:blur(1px);animation:drift linear infinite}
+.cloud::before,.cloud::after{content:"";position:absolute;background:inherit;border-radius:50%}
+.cloud::before{width:55%;height:180%;left:12%;bottom:20%}.cloud::after{width:40%;height:140%;right:14%;bottom:25%}
+:root[data-theme=dark] .cloud{opacity:.12}
+@media (prefers-color-scheme:dark){:root:not([data-theme=light]) .cloud{opacity:.12}}
+@keyframes drift{from{transform:translateX(-30vw)}to{transform:translateX(130vw)}}
+.hg{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,.9fr);gap:40px;align-items:center;position:relative;z-index:2}
+.hero-t h1{font-size:clamp(64px,12vw,132px)}
+.hero-t .sub{font-family:"Cormorant Garamond",serif;font-size:clamp(24px,3.4vw,34px);font-style:italic;color:var(--ink);margin:12px 0 18px}
+.hero-t p{color:var(--soft);max-width:30em}
+.arch{position:relative;justify-self:center;width:min(400px,100%)}
+.arch img{width:100%;aspect-ratio:3/4;object-fit:cover;object-position:center 75%;border-radius:999px 999px 26px 26px;border:8px solid #fff;box-shadow:0 30px 60px -25px rgba(226,85,124,.55)}
+.arch .tag{position:absolute;bottom:-18px;left:50%;transform:translateX(-50%);background:var(--rose);color:#fff;padding:8px 22px;border-radius:99px;font-weight:700;white-space:nowrap;font-size:15px}
+.heart{position:absolute;color:var(--rose);animation:beat 1.6s ease-in-out infinite}
+@keyframes beat{50%{transform:scale(1.25)}}
+.scrollcue{position:absolute;bottom:22px;left:50%;transform:translateX(-50%);color:var(--soft);font-size:14px;z-index:2;animation:bob 2s infinite}
+@media(max-width:760px){.hg{grid-template-columns:1fr;text-align:center}.hero-t p{margin:auto}.arch{width:min(300px,80%);order:-1}}
+</style>
+<section id="hero">
+  <div class="cloud" style="top:12%;width:180px;height:44px;animation-duration:70s"></div>
+  <div class="cloud" style="top:28%;width:120px;height:30px;animation-duration:55s;animation-delay:-30s"></div>
+  <div class="cloud" style="top:6%;width:240px;height:56px;animation-duration:90s;animation-delay:-60s"></div>
+  <div class="wrap hg">
+    <div class="hero-t rv">
+      <h1>Happy Birthday</h1>
+      <div class="sub">to the girl who makes every day feel like spring</div>
+      <p>Today the whole world celebrates you, but nobody celebrates you quite like I do. Scroll down, there's a little story of us waiting for you.</p>
+    </div>
+    <div class="arch rv">
+      <img src="p6.jpg" alt="The two of us, heads together, smiling">
+      <span class="tag">My favourite person ♡</span>
+      <span class="heart" style="top:-14px;right:10px;font-size:40px">♥</span>
+      <span class="heart" style="top:30%;left:-22px;font-size:26px;animation-delay:.5s">♥</span>
+    </div>
+  </div>
+  <div class="scrollcue">scroll for our story ↓</div>
+</section>
+
+<style>
+.ch{padding:90px 0;position:relative}
+.ch.tint{background:linear-gradient(180deg,var(--bg),var(--rose2) 50%,var(--bg))}
+.ch.sky{background:linear-gradient(180deg,var(--bg),var(--sky2) 50%,var(--bg))}
+.chhead{text-align:center;margin-bottom:46px}
+.chhead .no{display:inline-block;color:var(--sky);font-weight:700;font-size:15px;margin-bottom:4px}
+:root .ch.tint .chhead .no{color:var(--rose)}
+.chhead p{color:var(--soft);max-width:36em;margin:10px auto 0;font-family:"Cormorant Garamond",serif;font-size:22px;font-style:italic}
+.grid3{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:22px;align-items:center}
+.ph{background:#fff;padding:10px 10px 40px;border-radius:6px;box-shadow:0 20px 45px -22px rgba(30,40,70,.45);position:relative;transition:transform .5s}
+.ph:hover{transform:rotate(0) scale(1.03)!important}
+.ph img{width:100%;aspect-ratio:3/4;object-fit:cover;border-radius:3px}
+.ph figcaption{position:absolute;bottom:8px;left:0;right:0;text-align:center;font-family:"Great Vibes",cursive;font-size:24px;color:#e2557c}
+.vid{position:relative;border-radius:28px;overflow:hidden;border:6px solid #fff;box-shadow:0 30px 60px -25px rgba(60,130,190,.6);aspect-ratio:9/16;background:#000}
+.vid video{width:100%;height:100%;object-fit:cover}
+.snd{position:absolute;right:12px;bottom:12px;width:44px;height:44px;border-radius:50%;border:0;background:rgba(255,255,255,.88);color:#e2557c;font-size:18px;display:grid;place-items:center}
+.quote{text-align:center;font-family:"Cormorant Garamond",serif;font-size:clamp(24px,3.4vw,34px);font-style:italic;max-width:24em;margin:54px auto 0;color:var(--ink)}
+.quote b{color:var(--rose);font-weight:600}
+@media(max-width:760px){.grid3{grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}.grid3 .vid{grid-column:1/-1;width:min(340px,100%);margin:auto;order:-1}}
+</style>
+
+<section class="ch sky" id="sea">
+  <div class="wrap">
+    <div class="chhead rv"><span class="no">Chapter one</span><h2>By the sea</h2><p>Grey skies, salty wind, and you holding my hand like it was the most natural thing in the world.</p></div>
+    <div class="grid3">
+      <figure class="ph rv" style="transform:rotate(-4deg);margin:0"><img src="p1.jpg" alt="Mirror selfie together" loading="lazy"><figcaption>us, being us</figcaption></figure>
+      <div class="vid rv"><video src="beach.mp4" poster="beach.jpg" muted loop playsinline preload="metadata"></video><button class="snd" aria-label="Sound on">♪</button></div>
+      <figure class="ph rv" style="transform:rotate(4deg);margin:0"><img src="p2.jpg" alt="Selfie, you blowing a kiss" loading="lazy"><figcaption>that pout though</figcaption></figure>
+    </div>
+    <div class="quote rv">"Follow me" you said, and honestly, <b>I'd follow you anywhere.</b></div>
+  </div>
+</section>
+
+<section class="ch tint" id="red">
+  <div class="wrap">
+    <div class="chhead rv"><span class="no">Chapter two</span><h2>The girl in red</h2><p>Green trees, blue sky, a flower in your hair. I still can't believe you're mine.</p></div>
+    <div class="grid3">
+      <div class="vid rv"><video src="walk.mp4" poster="walk.jpg" muted loop playsinline preload="metadata"></video><button class="snd" aria-label="Sound on">♪</button></div>
+      <figure class="ph rv" style="transform:rotate(-3deg);margin:0"><img src="p4.jpg" alt="You kissing my cheek" loading="lazy"><figcaption>best kiss ever</figcaption></figure>
+      <div class="vid rv"><video src="cuddle.mp4" poster="cuddle.jpg" muted loop playsinline preload="metadata"></video><button class="snd" aria-label="Sound on">♪</button></div>
+    </div>
+    <div class="quote rv">Every picture with you is my favourite picture. <b>Every day with you is my favourite day.</b></div>
+  </div>
+</section>
+
+<section class="ch sky" id="little">
+  <div class="wrap">
+    <div class="chhead rv"><span class="no">Chapter three</span><h2>Little moments</h2><p>Shopping trips, soft toys, late evening selfies. The small things are the big things with you.</p></div>
+    <div class="grid3">
+      <figure class="ph rv" style="transform:rotate(-4deg);margin:0"><img src="p3.jpg" alt="Mirror selfie in a store" loading="lazy"><figcaption>shopping buddies</figcaption></figure>
+      <figure class="ph rv" style="transform:rotate(2deg);margin:0"><img src="p5.jpg" alt="Evening selfie, you pouting" loading="lazy"><figcaption>my sunshine</figcaption></figure>
+      <figure class="ph rv" style="transform:rotate(-2deg);margin:0"><img src="p6.jpg" alt="Evening selfie, heads together" loading="lazy" style="object-position:center 30%"><figcaption>forever us</figcaption></figure>
+    </div>
+  </div>
+</section>
+
+<style>
+#reasons{padding:80px 0;background:var(--rose);color:#fff;text-align:center}
+#reasons h2{color:#fff}
+.rs{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:16px;margin-top:36px}
+.r{background:rgba(255,255,255,.14);border:1px solid rgba(255,255,255,.35);border-radius:20px;padding:24px 20px;min-height:150px;display:grid;place-items:center;cursor:pointer;transition:background .3s,transform .3s}
+.r:hover{transform:translateY(-4px)}
+.r .f{font-family:"Great Vibes",cursive;font-size:40px}
+.r .b{display:none;font-family:"Cormorant Garamond",serif;font-size:22px;font-style:italic}
+.r.on{background:#fff;color:#e2557c}.r.on .f{display:none}.r.on .b{display:block}
+#reasons small{display:block;margin-top:18px;opacity:.85}
+</style>
+<section id="reasons">
+  <div class="wrap">
+    <h2 class="rv">Reasons I love you</h2>
+    <div class="rs" id="rs"></div>
+    <small>tap each card to open it</small>
+  </div>
+</section>
+
+<style>
+#letter{padding:100px 0;background:linear-gradient(180deg,var(--sky2),var(--bg))}
+.paper{max-width:720px;margin:auto;background:var(--card);border-radius:24px;padding:clamp(28px,6vw,60px);box-shadow:0 30px 70px -35px rgba(60,130,190,.55);position:relative;border-top:8px solid var(--sky)}
+.paper::after{content:"♥";position:absolute;top:-30px;left:50%;transform:translateX(-50%);width:56px;height:56px;border-radius:50%;background:var(--rose);color:#fff;display:grid;place-items:center;font-size:24px}
+.paper h2{text-align:center;margin-bottom:20px}
+#typed{font-family:"Cormorant Garamond",serif;font-size:clamp(20px,2.6vw,24px);line-height:1.6;white-space:pre-line;min-height:12em}
+#typed::after{content:"|";color:var(--rose);animation:blink 1s steps(1) infinite}
+#typed.done::after{content:""}
+@keyframes blink{50%{opacity:0}}
+.sign{text-align:right;font-family:"Great Vibes",cursive;font-size:34px;color:var(--rose);margin-top:14px}
+</style>
+<section id="letter">
+  <div class="wrap">
+    <div class="paper rv">
+      <h2>My birthday letter</h2>
+      <div id="typed"></div>
+      <div class="sign">Forever yours ♡</div>
+    </div>
+  </div>
+</section>
+
+<style>
+#cake{padding:90px 0 110px;text-align:center;background:linear-gradient(180deg,var(--bg),var(--rose2))}
+#cake p{color:var(--soft)}
+.ck{position:relative;width:260px;height:250px;margin:40px auto 30px}
+.tier{position:absolute;left:50%;transform:translateX(-50%);border-radius:16px}
+.t1{bottom:0;width:240px;height:90px;background:#f4a3bb}
+.t2{bottom:84px;width:180px;height:76px;background:#fff;border:3px solid #f4a3bb}
+.drip{position:absolute;top:-2px;left:0;right:0;height:26px;background:radial-gradient(circle at 12px 0,#8fd3f4 14px,transparent 15px) 0 0/30px 26px repeat-x}
+.plate{position:absolute;bottom:-10px;left:50%;transform:translateX(-50%);width:280px;height:18px;border-radius:50%;background:var(--sky)}
+.cds{position:absolute;bottom:160px;left:50%;transform:translateX(-50%);display:flex;gap:26px}
+.cd{width:12px;height:46px;background:repeating-linear-gradient(45deg,#8fd3f4 0 6px,#fff 6px 12px);border-radius:3px;position:relative;border:0;padding:0}
+.cd::before{content:"";position:absolute;bottom:100%;left:50%;width:14px;height:24px;margin-left:-7px;background:radial-gradient(ellipse at 50% 70%,#fff6a8,#ffb23f 55%,#ff6b3d);border-radius:50% 50% 50% 50%/60% 60% 40% 40%;animation:flick .3s ease-in-out infinite alternate;transition:opacity .4s}
+.cd.out::before{opacity:0}
+.cd.out::after{content:"";position:absolute;bottom:100%;left:50%;width:4px;height:30px;background:linear-gradient(transparent,rgba(160,160,170,.6));animation:smoke 1.6s forwards}
+@keyframes flick{to{transform:scale(.9,1.08) rotate(3deg)}}
+@keyframes smoke{to{transform:translateY(-30px);opacity:0}}
+#wish{display:none;margin-top:10px}
+#wish.on{display:block;animation:pop .8s}
+#wish h1{font-size:clamp(56px,11vw,110px)}
+@keyframes pop{from{transform:scale(.6);opacity:0}}
+#conf{position:fixed;inset:0;pointer-events:none;z-index:40}
+</style>
+<section id="cake">
+  <div class="wrap">
+    <h2 class="rv">Make a wish</h2>
+    <p>Close your eyes, make a wish, then tap each candle to blow it out.</p>
+    <div class="ck">
+      <div class="plate"></div>
+      <div class="tier t1"><div class="drip"></div></div>
+      <div class="tier t2"></div>
+      <div class="cds"><button class="cd" aria-label="Candle"></button><button class="cd" aria-label="Candle"></button><button class="cd" aria-label="Candle"></button><button class="cd" aria-label="Candle"></button></div>
+    </div>
+    <div id="wish">
+      <h1>Happy Birthday, my love</h1>
+      <p class="serif" style="font-size:24px;font-style:italic;color:var(--ink)">May every wish you made today find its way to you. I'll be right here, cheering the loudest, today and always.</p>
+      <button class="btn alt" id="again">Celebrate again</button>
+    </div>
+  </div>
+</section>
+
+<style>
+footer{padding:34px 20px;text-align:center;color:var(--soft);font-size:15px;background:var(--rose2)}
+footer b{font-family:"Great Vibes",cursive;font-size:28px;font-weight:400;color:var(--rose)}
+</style>
+<footer><b>made with all my love, just for you</b><br>19 December 2026</footer>
+
+<div id="petals"></div>
+<canvas id="conf"></canvas>
+
+<script>
+{
+const $=s=>document.querySelector(s),$$=s=>[...document.querySelectorAll(s)];
+const calm=matchMedia('(prefers-reduced-motion:reduce)').matches;
+
+// petals
+function petal(){const p=document.createElement('div');p.className='pt';p.style.left=Math.random()*100+'vw';p.style.setProperty('--dx',(Math.random()*160-80)+'px');p.style.animationDuration=(7+Math.random()*7)+'s';p.style.transform=`scale(${.6+Math.random()*.8})`;$('#petals').appendChild(p);setTimeout(()=>p.remove(),15000)}
+let petalTimer;function startPetals(){if(calm)return;for(let i=0;i<12;i++)setTimeout(petal,i*180);petalTimer=setInterval(petal,900)}
+
+// gate
+$('#openBtn').addEventListener('click',()=>{$('#gate').classList.add('open');setTimeout(()=>{$('#gate').classList.add('gone');startPetals();confetti(160)},900)});
+
+// reveal + autoplay videos in view
+const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting)e.target.classList.add('in')}),{threshold:.15});
+$$('.rv').forEach(el=>io.observe(el));
+const vo=new IntersectionObserver(es=>es.forEach(e=>{const v=e.target;if(e.isIntersecting)v.play().catch(()=>{});else v.pause()}),{threshold:.4});
+$$('video').forEach(v=>vo.observe(v));
+$$('.snd').forEach(b=>b.addEventListener('click',()=>{const v=b.previousElementSibling,on=v.muted;$$('video').forEach(x=>x.muted=true);$$('.snd').forEach(x=>{x.textContent='♪';x.setAttribute('aria-label','Sound on')});if(on){v.muted=false;v.play().catch(()=>{});b.textContent='❚❚';b.setAttribute('aria-label','Sound off')}}));
+
+// reasons
+const reasons=[['Your smile','It fixes every bad day in two seconds flat.'],['Your laugh','My favourite sound in the whole world.'],['Your heart','So kind, so soft, so full of love.'],['Your pouts','Every single selfie, and I love it.'],['Your patience','You put up with me, which is a superpower.'],['You, just you','There is no one else, there never will be.']];
+$('#rs').innerHTML=reasons.map(([f,b],i)=>`<button class="r rv" style="font:inherit;color:inherit"><span class="f">${f}</span><span class="b">${b}</span></button>`).join('');
+$$('.r').forEach(r=>{io.observe(r);r.addEventListener('click',()=>r.classList.toggle('on'))});
+
+// typed letter
+const letter=`My love,
+
+Happy birthday to the most beautiful soul I know. Thank you for every smile, every silly pout, every walk by the sea and every moment you make ordinary days feel magical.
+
+You are my calm, my chaos, my best friend and my home. I hope this year brings you everything your heart wants, and I promise to be there for every bit of it.
+
+I love you more than words, more than photos, more than all the skies we've stood under together.`;
+let typedStarted=false;const to=new IntersectionObserver(es=>{if(es[0].isIntersecting&&!typedStarted){typedStarted=true;type()}},{threshold:.3});to.observe($('#typed'));
+function type(){const el=$('#typed');if(calm){el.textContent=letter;el.classList.add('done');return}let i=0;(function step(){el.textContent=letter.slice(0,++i);if(i<letter.length)setTimeout(step,letter[i-1]==='\n'?220:28);else el.classList.add('done')})()}
+
+// cake
+$$('.cd').forEach(c=>c.addEventListener('click',()=>{c.classList.add('out');if($$('.cd:not(.out)').length===0){setTimeout(()=>{$('#wish').classList.add('on');confetti(260)},500)}}));
+$('#again').addEventListener('click',()=>{$$('.cd').forEach(c=>c.classList.remove('out'));$('#wish').classList.remove('on')});
+
+// confetti
+const cv=$('#conf'),cx=cv.getContext('2d');let parts=[],running=false;
+function size(){cv.width=innerWidth*devicePixelRatio;cv.height=innerHeight*devicePixelRatio;cx.setTransform(devicePixelRatio,0,0,devicePixelRatio,0,0)}size();addEventListener('resize',size);
+function confetti(n){if(calm)return;const cols=['#e2557c','#ffd6e2','#8fd3f4','#ffffff','#f07196','#5bb8e8'];for(let i=0;i<n;i++)parts.push({x:innerWidth/2,y:innerHeight*.45,vx:(Math.random()-.5)*14,vy:-Math.random()*14-4,r:Math.random()*6+4,c:cols[i%cols.length],a:Math.random()*6,s:Math.random()*.3-.15,h:Math.random()<.3});if(!running){running=true;requestAnimationFrame(tick)}}
+function tick(){cx.clearRect(0,0,innerWidth,innerHeight);parts=parts.filter(p=>p.y<innerHeight+30);for(const p of parts){p.vy+=.28;p.vx*=.99;p.x+=p.vx;p.y+=p.vy;p.a+=p.s;cx.save();cx.translate(p.x,p.y);cx.rotate(p.a);cx.fillStyle=p.c;if(p.h){cx.font=p.r*3+'px serif';cx.fillText('♥',0,0)}else cx.fillRect(-p.r/2,-p.r/4,p.r,p.r/2);cx.restore()}if(parts.length)requestAnimationFrame(tick);else{running=false;cx.clearRect(0,0,innerWidth,innerHeight)}}
+}
+</script>
+</body>
+</html>
